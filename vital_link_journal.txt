@@ -1,0 +1,9 @@
+patient :bilbo Baggins
+DOB: 2890-09-22
+MRN:123456
+Allergies:None
+Medication: herbal tea as needed for relaxation
+Reason for visit: Routine check -up before next adventure
+vitals:BP 118/76,HR 68 Temp 98.4 
+ Assessment:Excellent health for a hobbit of his age.
+Plan: maintian balanced diet regular walks, and minimal dragon exposure.
